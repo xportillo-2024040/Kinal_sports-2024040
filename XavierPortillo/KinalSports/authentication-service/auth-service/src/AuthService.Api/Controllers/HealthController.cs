@@ -1,10 +1,9 @@
-using System;
 using Microsoft.AspNetCore.Mvc;
 
 namespace AuthService.Api.Controllers;
 
 [ApiController]
-[Route("Api/v1/[controller]")]
+[Route("api/v1/[controller]")]
 public class HealthController : ControllerBase
 {
     [HttpGet]
@@ -13,9 +12,10 @@ public class HealthController : ControllerBase
         var response = new
         {
             status = "Healthy",
-            timestamp = DateTime.UtcNow.ToString("yyyy-MM-.ddTHH:mm:ss.fffz"),
-            service = "Kinal Sports AuthService"
+            timestamp = DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ss.fffZ"),
+            service = "KinalSports Authentication Service"
         };
+
         return Ok(response);
     }
 }

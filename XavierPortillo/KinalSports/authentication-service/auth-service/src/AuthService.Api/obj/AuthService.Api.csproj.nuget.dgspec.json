@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\AuthService.Api\\AuthService.Api.csproj": {}
+    "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\Authservice.api\\AuthService.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\AuthService.Api\\AuthService.Api.csproj": {
+    "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\Authservice.api\\AuthService.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\AuthService.Api\\AuthService.Api.csproj",
+        "projectUniqueName": "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\Authservice.api\\AuthService.Api.csproj",
         "projectName": "AuthService.Api",
-        "projectPath": "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\AuthService.Api\\AuthService.Api.csproj",
+        "projectPath": "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\Authservice.api\\AuthService.Api.csproj",
         "packagesPath": "C:\\Users\\Labc29\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\AuthService.Api\\obj\\",
+        "outputPath": "C:\\Users\\Informatica\\Documents\\XavierPortillo\\KinalSports\\authentication-service\\auth-service\\src\\Authservice.api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Labc29\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -246,12 +246,6 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "dependencies": {
-            "System.ComponentModel.Annotations": {
-              "target": "Package",
-              "version": "[5.0.0, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -318,10 +312,6 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
-            "EFCore.NamingConventions": {
-              "target": "Package",
-              "version": "[9.0.0, )"
-            },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[9.0.9, )"
